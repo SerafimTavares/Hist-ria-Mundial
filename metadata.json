@@ -1,0 +1,7 @@
+{
+  "name": "História Mundial por Serafim Tavares",
+  "description": "Um podcast dedicado à análise da história mundial sob uma ótica anti-imperialista, explorando geoestratégia e as dinâmicas de poder global.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
